@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3e8d2">
+  <meta name="description" content="Support Bangzlive and help keep the streams going.">
+  <title>Support Bangzlive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Bangzlive home"><span class="brand-mark">B</span> BANGZ<span>LIVE</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#why">Why support?</a>
+      <a href="#donate">Donate</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="#donate">Support the stream <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> LIVE COMMUNITY • BIG THANKS</p>
+        <h1>Keep the stream<br><em>alive.</em></h1>
+        <p class="hero-text">Enjoying the content? Your support helps Bangzlive keep creating, streaming and bringing the community together. Every contribution means a lot.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#donate">Make a donation <span aria-hidden="true">♡</span></a>
+          <a class="text-link" href="#why">See what you support <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="trust-note"><span class="check">✓</span> Direct mobile money support • No account needed</div>
+      </div>
+      <div class="hero-art" aria-label="Bangzlive streaming support graphic">
+        <div class="art-glow"></div>
+        <div class="floating-tag tag-top">YOUR SUPPORT = MORE STREAMS</div>
+        <div class="screen-card">
+          <div class="screen-top"><span></span><span></span><span></span><b>BANGZLIVE</b></div>
+          <div class="screen-content">
+            <div class="play-icon">▶</div>
+            <div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p>THANKS FOR<br><strong>THE LOVE!</strong></p>
+          </div>
+          <div class="screen-bottom"><span>● STREAMING COMMUNITY</span><span>♥ ♥ ♥</span></div>
+        </div>
+        <div class="floating-tag tag-bottom">BUILT WITH THE COMMUNITY <span>✦</span></div>
+      </div>
+    </section>
+
+    <section class="why section" id="why">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE GOES A LONG WAY</p>
+        <h2>What your support<br><em>makes possible.</em></h2>
+      </div>
+      <div class="benefits">
+        <article class="benefit-card">
+          <div class="benefit-icon blue">▣</div>
+          <h3>Better streams</h3>
+          <p>Help improve stream quality, setup and the overall viewing experience.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="benefit-icon tan">✦</div>
+          <h3>More content</h3>
+          <p>Help make room for fresh ideas, more sessions and new community moments.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="benefit-icon brown">♥</div>
+          <h3>Community love</h3>
+          <p>Your contribution helps keep this channel growing. Thank you for being here.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="donate-section section" id="donate">
+      <div class="donate-intro">
+        <p class="eyebrow">SUPPORT BANGZLIVE</p>
+        <h2>Send some<br><em>love.</em></h2>
+        <p>Choose an amount or enter your own. Then use the mobile money details to send your contribution.</p>
+        <div class="secure-note"><span>♡</span> Thank you for supporting an independent creator.</div>
+      </div>
+      <div class="donate-panel">
+        <div class="panel-top">
+          <div><p class="panel-kicker">YOUR CONTRIBUTION</p><h3>Make it count.</h3></div>
+          <span class="heart-bubble">♥</span>
+        </div>
+        <p class="field-label">Choose an amount (UGX)</p>
+        <div class="amount-grid" role="group" aria-label="Suggested donation amounts">
+          <button class="amount" data-amount="2000" type="button">2,000</button>
+          <button class="amount selected" data-amount="5000" type="button">5,000</button>
+          <button class="amount" data-amount="10000" type="button">10,000</button>
+          <button class="amount" data-amount="20000" type="button">20,000</button>
+        </div>
+        <label class="field-label" for="customAmount">Or enter another amount</label>
+        <div class="amount-input"><span>UGX</span><input id="customAmount" type="number" min="500" step="500" inputmode="numeric" placeholder="e.g. 3,000"></div>
+        <div class="payment-box">
+          <div class="payment-title"><span class="payment-icon">↗</span><div><b>Mobile Money</b><small>Send directly to the channel owner</small></div></div>
+          <div class="number-row"><div><small>RECIPIENT NUMBER</small><strong id="recipientNumber">0779 199 835</strong></div><button id="copyNumber" class="copy-button" type="button">Copy number</button></div>
+          <p class="payment-help">Open your mobile money menu, choose Send Money, enter the number above, confirm the recipient's name, and send your chosen amount.</p>
+          <p class="warning">Always verify the recipient name shown by your mobile money provider before confirming. This page does not process payments automatically.</p>
+        </div>
+        <button id="donateButton" class="button button-primary donate-button" type="button">I've sent my support <span>♡</span></button>
+        <p id="statusMessage" class="status-message" role="status" aria-live="polite">Select an amount to see your donation total.</p>
+      </div>
+    </section>
+
+    <section class="qr-strip section">
+      <div><p class="eyebrow">STREAM OVERLAY TIP</p><h2>Keep Bangzlive<br><em>on screen.</em></h2><p>Show the QR code during your stream so viewers can scan the mobile money number and support you.</p></div>
+      <div class="qr-card"><img src="donate-qr.png" alt="QR code containing Bangzlive mobile money number"><div><b>SCAN TO SUPPORT</b><small>0779 199 835</small></div></div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="section-heading"><p class="eyebrow">GOOD TO KNOW</p><h2>Quick <em>answers.</em></h2></div>
+      <details><summary>Does this website take a cut?</summary><p>No. The page only displays your mobile money details and instructions. Viewers send money directly using their mobile money service.</p></details>
+      <details><summary>Does the donation button send money automatically?</summary><p>No. For security, viewers complete the transfer themselves in their mobile money menu. The website cannot initiate or verify a transfer without an approved payment-provider integration.</p></details>
+      <details><summary>Can I change the number or payment instructions?</summary><p>Yes. Open <code>script.js</code> and update the recipient number and instructions. Also regenerate the QR code if the number changes.</p></details>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">B</span> BANGZ<span>LIVE</span></a><p>Made with <span class="footer-heart">♥</span> for the community.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
